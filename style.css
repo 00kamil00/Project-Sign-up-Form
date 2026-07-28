@@ -4,6 +4,13 @@
     padding: 0;
 }
 
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
 @font-face {
     font-family: 'Norse';
     src: url('fonts/Norse.otf') format('opentype');
@@ -73,6 +80,8 @@
     margin-bottom: 30px;
 }
 
+
+
 .container-2 {
     height: 35%;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
@@ -98,15 +107,6 @@ input:user-invalid {
     border-color: red;
 }
 
-
-.container-3 {
-    border: 2px solid green;
-    height: 25%;
-}
-
-
-
-
 .form-container {
     display: flex;
     flex-wrap: wrap;
@@ -130,4 +130,52 @@ h1 {
 .form-group input {
     width: 60%;
     padding: 7px;
+}
+
+
+
+.container-3 {
+    height: 25%;
+}
+
+.container-3 p {
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    height: 45px;
+    width: 250px;
+
+    font-size: 1.2rem;
+
+    background-color: #596D48;
+    color: white;
+    
+    border: none;
+    border-radius: 7px;
+
+    margin-top: 35px;
+    margin-left: 40px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #546347;
+    transform: scale(0.99);
+}
+
+button:active {
+    background-color: #596D48;
 }
