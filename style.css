@@ -58,7 +58,6 @@
 
 
 .container-1 {
-    border: 2px solid red;
     height: 40%;
     background-color: #F0F0F0;
     
@@ -75,9 +74,30 @@
 }
 
 .container-2 {
-    border: 2px solid blue;
     height: 35%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 }
+
+label {
+    font-size: 0.8rem;
+    font-weight: 450;
+    letter-spacing: 0.08em;
+}
+
+input {
+    border: 2px solid #E5E7EB;
+    outline: none;
+
+}
+
+input:focus {
+    border-color: rgb(77, 154, 255);
+}
+
+input:user-invalid {
+    border-color: red;
+}
+
 
 .container-3 {
     border: 2px solid green;
@@ -96,6 +116,7 @@
 h1 {
     margin-top: 20px;
     margin-left: 40px;
+    font-weight: 500;
 }
 
 .form-group {
