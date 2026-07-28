@@ -4,44 +4,68 @@
     padding: 0;
 }
 
+@font-face {
+    font-family: 'Norse';
+    src: url('fonts/Norse.otf') format('opentype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url('fonts/Norsebold.otf') format('opentype');
+    font-weight: bold;
+}
+
 .container {
     display: flex;
 }
 
 .left-side {
-    border: 2px solid green;
     height: 100vh;
     width: 35vw;
+    background-image: url(assets/bimg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .right-side {
-    border: 2px solid blue;
     height: 100vh;
     width: 65vw;
 }
 
 .logo {
-    border: 2px solid black;
     width: 100%;
     height: 150px;
     margin-top: 40%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    font-family: 'Norse', sans-serif;
+    font-size: 6rem;
+    font-weight: bold;
 }
 
 .container-1 {
-    border: 2px solid pink;
+    border: 2px solid red;
     height: 40%;
 }
 
 .container-2 {
-    border: 2px solid purple;
+    border: 2px solid blue;
     height: 35%;
 }
 
 .container-3 {
-    border: 2px solid gold;
+    border: 2px solid green;
     height: 25%;
 }
-/* ^site layout */
+
 
 
 
