@@ -16,6 +16,8 @@
     font-weight: bold;
 }
 
+
+
 .container {
     display: flex;
 }
@@ -32,6 +34,7 @@
 .right-side {
     height: 100vh;
     width: 65vw;
+    font-family: 'Roboto', system-ui, -apple-system, sans-serif;
 }
 
 .logo {
@@ -51,9 +54,24 @@
     font-weight: bold;
 }
 
+
+
+
 .container-1 {
     border: 2px solid red;
     height: 40%;
+    background-color: #F0F0F0;
+    
+    font-size: 1.8rem;
+    font-weight: 500;
+
+    padding-top: 150px;
+    padding-left: 40px;
+    padding-right: 380px;
+}
+
+.container-1 p {
+    margin-bottom: 30px;
 }
 
 .container-2 {
